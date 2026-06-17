@@ -1,0 +1,11 @@
+Comparing YOLO-World vs standard YOLOv8 on 1407 queries...
+Loaded 2730 pre-translated entities from cache.
+Loading YOLO-World model...
+Loading standard YOLOv8 model (COCO classes)...
+
+==================================================
+OBJECT DETECTION MODEL COMPARISON RESULTS (Recall @ GT) - FULLY OPTIMIZED
+==================================================
+YOLO-World (Open Vocab): 727/1407 (51.67%)
+YOLOv8s (COCO only)    : 157/1407 (11.16%)
+==================================================
